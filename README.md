@@ -51,9 +51,9 @@ src/
 
 ## AI chat
 
-The chat answers from the profile data in this repository. It uses Vercel AI Gateway, which signs in
-automatically on Vercel. To use it locally, set `AI_GATEWAY_API_KEY`. The model and limits are in
-`src/config/chat.ts`.
+The chat answers from the profile data in this repository. It appears when
+`GOOGLE_GENERATIVE_AI_API_KEY` is set at build time. The model is in `src/server/chat/model.ts` and
+the limits are in `src/config/chat.ts`.
 
 ## Deploy
 

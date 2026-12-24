@@ -4,8 +4,9 @@ import {
   streamText,
   toUIMessageStream,
 } from 'ai';
-import { chatLimits, chatModel } from '@/config/chat';
+import { chatLimits } from '@/config/chat';
 import { chatInstructions } from '@/server/chat/instructions';
+import { chatModel, isChatEnabled } from '@/server/chat/model';
 import { parseMessages } from '@/server/chat/parse-messages';
 import { isAllowed } from '@/server/chat/rate-limit';
 
@@ -13,6 +14,10 @@ export const maxDuration = 30;
 
 export async function POST(request: Request) {
   const client = request.headers.get('x-real-ip') ?? 'local';
+
+  if (!isChatEnabled) {
+    return new Response(null, { status: 503 });
+  }
 
   if (request.headers.get('sec-fetch-site') !== 'same-origin') {
     return new Response(null, { status: 403 });

@@ -11,6 +11,7 @@ import { ChatPanel } from '@/features/chat/chat-panel';
 import { ChatProvider } from '@/features/chat/chat-provider';
 import { resolveLocale } from '@/i18n/params';
 import { routing } from '@/i18n/routing';
+import { isChatEnabled } from '@/server/chat/model';
 
 export const viewport: Viewport = {
   themeColor: [
@@ -53,7 +54,7 @@ export default async function LocaleLayout({
               <Backdrop />
               <SiteControls />
               {children}
-              <ChatPanel />
+              {isChatEnabled && <ChatPanel />}
             </ChatProvider>
           </AppProviders>
         </NextIntlClientProvider>
