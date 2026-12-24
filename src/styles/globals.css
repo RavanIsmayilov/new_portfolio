@@ -45,3 +45,8 @@
     animation: none;
   }
 }
+
+[data-square-cursor],
+[data-square-cursor] *:not(input, textarea) {
+  cursor: none;
+}
