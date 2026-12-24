@@ -38,6 +38,7 @@ export async function POST(request: Request) {
     instructions: chatInstructions,
     messages: await convertToModelMessages(messages),
     maxOutputTokens: chatLimits.outputTokens,
+    timeout: { firstChunkMs: chatLimits.silenceMs, chunkMs: chatLimits.silenceMs },
   });
 
   return createUIMessageStreamResponse({

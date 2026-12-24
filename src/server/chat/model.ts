@@ -1,5 +1,8 @@
 import 'server-only';
-import { google } from '@ai-sdk/google';
+import { createGoogle } from '@ai-sdk/google';
+import { fetchWithRetry } from './fetch-with-retry';
+
+const google = createGoogle({ fetch: fetchWithRetry });
 
 export const chatModel = google('gemini-3.1-flash-lite');
 
