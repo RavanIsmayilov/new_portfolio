@@ -1,0 +1,28 @@
+<Section id="overview">
+
+Unhook checks suspicious messages on a website and in a Telegram bot. Send the text or a screenshot and it says whether the message is a scam, which kind it is and what to do next. I built it with my team, Aura, at a hackathon.
+
+</Section>
+
+<Section id="problem">
+
+People in Azerbaijan receive fake bonus and blocked card messages every day. Scammers write in Azerbaijani, drop the special letters or mix in Russian. Simple keyword filters miss these messages and flag real bank notices instead.
+
+</Section>
+
+<Section id="solution">
+
+The service removes personal data first, compares links with official domains and checks how old a domain is. A language model then judges the message and explains the reasons.
+
+Banks and mobile operators get their own view with campaigns that imitate their brand, a list of fake domains and alerts for new ones.
+
+</Section>
+
+<Section id="details">
+
+- **Privacy in text.** Card numbers, phone numbers and one-time codes are removed from messages before analysis.
+- **A second model as an attacker.** It writes new scam variants to fool the detector, and every miss becomes a test case.
+- **Fallback chain.** When one model reaches its limit, the next one takes over.
+- **Partner API.** Each company has its own key and sees only the data about its brand.
+
+</Section>

@@ -1,0 +1,28 @@
+<Section id="overview">
+
+ChainScope watches Ethereum-compatible networks. It reads blocks from a node, stores them, maps how addresses relate to each other and raises alerts when activity matches the rules you set.
+
+</Section>
+
+<Section id="problem">
+
+Raw blockchain data is public but hard to read. Funds can pass through several wallets in minutes, and many tools return a risk number without saying where it came from.
+
+</Section>
+
+<Section id="solution">
+
+Pick an address and the graph shows senders on the left and recipients on the right. Each score comes with the list of rules that matched and what each rule saw. An analyst can open an investigation or add the address to a watchlist from the same screen.
+
+The system is read-only. It holds no keys and cannot sign a transaction.
+
+</Section>
+
+<Section id="details">
+
+- **Chain reorganizations.** The indexer notices when recent blocks are replaced and repairs its own copy.
+- **Ordered indexing.** Blocks are fetched in parallel but saved strictly in order, and a database lock keeps two indexers off the same network.
+- **Heavy work in the background.** Indexing, risk checks and graph analysis go through a PostgreSQL queue, so the API stays responsive.
+- **Exact amounts.** Values travel as strings and stay `BigInt` in the browser until they are displayed.
+
+</Section>

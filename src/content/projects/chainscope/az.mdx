@@ -1,0 +1,28 @@
+<Section id="overview">
+
+ChainScope Ethereum ilə uyğun şəbəkələri izləyir. Blokları node-dan oxuyub saxlayır, ünvanlar arasındakı əlaqələri qurur və fəaliyyət sənin qaydalarına uyğun gələndə xəbərdarlıq göndərir.
+
+</Section>
+
+<Section id="problem">
+
+Blokçeyn məlumatı açıqdır, amma onu oxumaq çətindir. Vəsait bir neçə dəqiqəyə bir neçə cüzdandan keçə bilir. Bir çox alət isə risk balını göstərir, amma onun haradan gəldiyini demir.
+
+</Section>
+
+<Section id="solution">
+
+Ünvanı seçəndə qrafın solunda göndərənlər, sağında alanlar görünür. Hər balın yanında hansı qaydaların uyğun gəldiyi və hər qaydanın nə gördüyü yazılır. Analitik eyni ekrandan araşdırma aça və ya ünvanı izləmə siyahısına əlavə edə bilir.
+
+Sistem yalnız oxuyur. Açar saxlamır və tranzaksiya imzalaya bilmir.
+
+</Section>
+
+<Section id="details">
+
+- **Zəncirin yenidən qurulması.** İndeksləyici son blokların dəyişdiyini görür və öz nüsxəsini düzəldir.
+- **Ardıcıl indeksləmə.** Bloklar paralel yüklənir, amma ciddi ardıcıllıqla yazılır. Verilənlər bazasındakı kilid iki indeksləyicinin eyni şəbəkədə işləməsinə imkan vermir.
+- **Ağır işlər arxa fonda.** İndeksləmə, risk yoxlaması və qraf analizi PostgreSQL növbəsindən keçir, API isə tez cavab verir.
+- **Dəqiq məbləğlər.** Məbləğlər mətn kimi ötürülür və ekranda göstərilənə qədər brauzerdə `BigInt` olaraq qalır.
+
+</Section>

@@ -1,0 +1,28 @@
+<Section id="overview">
+
+RealtimeOps is where an engineering team works through an incident. It covers the first report, the people involved, the tasks, the conversation and the review afterwards.
+
+</Section>
+
+<Section id="problem">
+
+Monitoring tools say that something broke. The work that follows is spread across chats, documents and calls, so people repeat steps and nobody has a full record.
+
+</Section>
+
+<Section id="solution">
+
+Each incident has its own room with a status, responders, a task board, a chat and a timeline. Changes appear for everyone at once. If nobody responds in time, the next level of the escalation policy is notified.
+
+After the incident, the team writes a review and turns follow-up actions into tracked tasks.
+
+</Section>
+
+<Section id="details">
+
+- **Controlled status changes.** A state machine checks every transition, and closing an incident requires a summary.
+- **Order that survives reconnects.** Each incident has its own event sequence, so a client can ask for everything it missed.
+- **Durable notifications.** Messages go through an outbox with retries, including email and webhooks.
+- **Clean architecture.** Domain and application code know nothing about the database, SignalR or ASP.NET Core.
+
+</Section>

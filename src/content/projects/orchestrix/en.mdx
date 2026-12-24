@@ -1,0 +1,28 @@
+<Section id="overview">
+
+Orchestrix runs multi-step background work, such as taking an order from payment to delivery. You describe the steps as a workflow, and the engine decides what can run, hands it to workers and records every attempt.
+
+</Section>
+
+<Section id="problem">
+
+Long processes fail halfway. A courier service times out after the card has already been charged, and nobody knows which steps finished. Restarting everything risks charging the customer twice.
+
+</Section>
+
+<Section id="solution">
+
+Each workflow is a versioned graph of tasks. When a task fails, the engine waits and tries again. When it runs out of attempts, the task moves to a separate list where a person can retry or skip it. Finished steps can also be undone in reverse order.
+
+The interface shows the run as a graph and a timeline, so the broken step is visible at once.
+
+</Section>
+
+<Section id="details">
+
+- **Safe task claiming.** Workers claim tasks with `SELECT ... FOR UPDATE SKIP LOCKED` and hold them on a lease that is recovered if a worker disappears.
+- **Reliable events.** State changes and their events are saved in one transaction through an outbox, then relayed to RabbitMQ.
+- **Isolated tenants.** Every query filters by tenant, and access depends on one of five roles.
+- **Tested delivery.** Argo CD deploys the Helm chart, and CI runs a rollout under load on every push.
+
+</Section>

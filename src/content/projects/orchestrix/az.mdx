@@ -1,0 +1,28 @@
+<Section id="overview">
+
+Orchestrix çoxaddımlı arxa fon işlərini icra edir. Məsələn, sifarişi ödənişdən çatdırılmaya qədər aparır. Addımları workflow kimi təsvir edirsən, sistem isə nəyin işə düşə biləcəyini müəyyən edir, işi worker-lərə verir və hər cəhdi qeyd edir.
+
+</Section>
+
+<Section id="problem">
+
+Uzun proseslər yarıda qırılır. Kartdan pul çıxılandan sonra kuryer xidməti cavab vermir və hansı addımların bitdiyi bilinmir. Hər şeyi yenidən başlatmaq müştəridən ikinci dəfə pul çıxılması riski yaradır.
+
+</Section>
+
+<Section id="solution">
+
+Hər workflow tapşırıqların versiyalı qrafıdır. Tapşırıq alınmayanda sistem gözləyir və yenidən cəhd edir. Cəhdlər bitəndə tapşırıq ayrıca siyahıya düşür və insan onu təkrar işə sala və ya ötürə bilər. Tamamlanmış addımları tərs ardıcıllıqla geri qaytarmaq da mümkündür.
+
+İnterfeys icranı qraf və zaman xətti kimi göstərir, ona görə problemli addım dərhal görünür.
+
+</Section>
+
+<Section id="details">
+
+- **Tapşırıqların təhlükəsiz götürülməsi.** Worker-lər tapşırığı `SELECT ... FOR UPDATE SKIP LOCKED` ilə müvəqqəti götürür. Worker itərsə, tapşırıq geri qaytarılır.
+- **Etibarlı hadisələr.** Vəziyyət dəyişikliyi və ona aid hadisə outbox vasitəsilə bir tranzaksiyada saxlanılır, sonra RabbitMQ-yə ötürülür.
+- **Ayrılmış şirkət məlumatları.** Hər sorğu şirkətə görə süzülür, giriş hüququ beş roldan birinə bağlıdır.
+- **Yoxlanılan yerləşdirmə.** Helm chart-ı Argo CD yerləşdirir, CI isə hər push-da yük altında yenilənməni sınaqdan keçirir.
+
+</Section>

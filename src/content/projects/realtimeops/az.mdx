@@ -1,0 +1,28 @@
+<Section id="overview">
+
+RealtimeOps mühəndis komandasının insidenti həll etdiyi yerdir. İlk xəbərdən sonrakı təhlilə qədər iştirakçıları, tapşırıqları və yazışmanı bir yerdə saxlayır.
+
+</Section>
+
+<Section id="problem">
+
+Monitorinq alətləri nəyinsə xarab olduğunu deyir. Sonrakı iş isə çatlara, sənədlərə və zənglərə səpələnir. Nəticədə insanlar eyni addımı təkrarlayır və heç kimdə tam mənzərə olmur.
+
+</Section>
+
+<Section id="solution">
+
+Hər insidentin statusu, iştirakçıları, tapşırıq lövhəsi, çatı və zaman xətti olan öz otağı var. Dəyişikliklər hamıda dərhal görünür. Vaxtında cavab verən olmasa, növbəti məsul səviyyəyə bildiriş gedir.
+
+İnsidentdən sonra komanda təhlil yazır və görüləcək işləri izlənən tapşırıqlara çevirir.
+
+</Section>
+
+<Section id="details">
+
+- **Nəzarətli status dəyişikliyi.** Hər keçidi state machine yoxlayır, insidenti bağlamaq üçün yekun mətn tələb olunur.
+- **Bağlantı qırılanda da qorunan ardıcıllıq.** Hər insidentin öz hadisə nömrələməsi var, ona görə istifadəçi buraxdığı hər şeyi ala bilir.
+- **İtməyən bildirişlər.** E-poçt və webhook daxil olmaqla, mesajlar təkrar cəhdli outbox-dan keçir.
+- **Təmiz arxitektura.** Domen və tətbiq kodu verilənlər bazasından, SignalR-dan və ASP.NET Core-dan asılı deyil.
+
+</Section>

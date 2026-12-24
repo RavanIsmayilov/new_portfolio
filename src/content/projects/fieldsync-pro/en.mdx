@@ -1,0 +1,28 @@
+<Section id="overview">
+
+FieldSync Pro is a Flutter app for field technicians. It covers work orders, checklists, evidence photos, customer signatures and time tracking on iOS and Android.
+
+</Section>
+
+<Section id="problem">
+
+Technicians often work in basements, factories and remote areas without a signal. An app that needs the network loses their work or stops them from closing a job.
+
+</Section>
+
+<Section id="solution">
+
+The phone’s own database is the main source of data. Every change is saved locally first and added to a queue that sends it when the connection returns. A sync screen shows what is waiting, what failed and what needs a decision.
+
+A demo mode with sample data lets anyone try the app without a server.
+
+</Section>
+
+<Section id="details">
+
+- **Conflict rules by ownership.** The dispatcher’s schedule wins on the server side, the technician’s notes win on the device, and changes made on both sides are resolved by hand.
+- **No duplicate changes.** Each queued operation carries an idempotency key, so a retry is not applied twice.
+- **Guarded completion.** A job cannot be closed until its checklist, photos and signature are complete.
+- **Protected access.** Tokens are kept in secure storage, with biometric unlock.
+
+</Section>
