@@ -13,11 +13,8 @@
   },
   "navigation": {
     "work": "Work",
-    "archive": "Archive",
+    "fun": "Fun",
     "about": "About"
-  },
-  "home": {
-    "projects": "Selected projects"
   },
   "projects": {
     "orchestrix": {
@@ -71,26 +68,6 @@
     },
     "screenshot": "{name} interface"
   },
-  "archive": {
-    "title": "More things I’ve built",
-    "description": "Backend systems, infrastructure tools and Android apps. Each one links to its source code.",
-    "items": {
-      "bookify": "Multi-tenant booking API with conflict protection at the database level, background jobs and Kubernetes deployment.",
-      "supportdesk": "Customer support platform with an SLA engine, real-time conversations and strict tenant isolation.",
-      "quorumkv": "Distributed key-value store on Raft with a gRPC API, watch streams and snapshots.",
-      "edgeflow": "Reverse proxy and API gateway with load balancing, rate limiting and circuit breakers.",
-      "eventpass": "Offline ticket check-in app for Android with signed QR codes and conflict-safe sync.",
-      "spendscope": "Offline personal finance app for Android with budgets, reports and backups.",
-      "dartSecret": "Dart package that limits how long tokens and other secrets stay in memory."
-    },
-    "filter": "Filter projects",
-    "categories": {
-      "all": "All",
-      "backend": "Backend",
-      "infrastructure": "Infrastructure",
-      "mobile": "Mobile"
-    }
-  },
   "about": {
     "metaTitle": "About",
     "description": "I started with front-end development, moved into mobile, and now spend much of my time on backend systems. I’m based in Baku, study blockchain technologies at master’s level, and I’m open to remote work.",
@@ -121,13 +98,15 @@
       "banktech": "BankTech Hackathon 2025",
       "sustainable": "Sustainable City Solutions Hackathon",
       "taghiyev": "Haji Zeynalabdin Taghiyev Hackathon",
-      "secure": "Secure Tomorrow Hackathon"
+      "secure": "Secure Tomorrow Hackathon",
+      "green": "Green Hackathon"
     },
     "intro": {
       "summary": "I’m a software engineer who likes knowing how every layer of a product works.",
       "path": "I started with front-end development, moved into mobile, and now spend much of my time on backend systems. I also study blockchain technologies at master’s level.",
       "location": "I live in Baku and I’m open to remote work."
-    }
+    },
+    "photo": "Photo of Ravan"
   },
   "career": {
     "bir": {
@@ -179,5 +158,60 @@
       "project": "What did he build with Flutter?",
       "experience": "Where has he worked?"
     }
+  },
+  "work": {
+    "filter": "Filter projects",
+    "categories": {
+      "all": "All",
+      "web": "Web",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "desktop": "Desktop",
+      "systems": "Systems and tools",
+      "data": "Data and SQL"
+    },
+    "repositories": {
+      "incidentops": "Incident platform with on-call rotations, escalation rules and a live operations dashboard.",
+      "supportdesk-enterprise": "Customer support platform with an SLA engine and real-time conversations.",
+      "bookify-platform-api": "Booking API that prevents double bookings at the database level.",
+      "ledgercore": "Double-entry ledger with row locking, idempotent APIs and reconciliation.",
+      "accessgate": "Identity service with roles, sessions, API keys and an audit log.",
+      "legacybridge": "Tool for moving Oracle systems to .NET and PostgreSQL with checked cutovers.",
+      "ordersphere-api": "E-commerce backend for orders, stock reservations, payments and refunds.",
+      "stockguard-api": "Inventory API for several warehouses with transfers and low-stock alerts.",
+      "supperflow-api": "Ticket management API that keeps each company’s data separate.",
+      "docuflow": "Document service that stores versions, extracts text and searches files.",
+      "apisentinel": "Uptime monitor that checks APIs on a schedule and opens incidents.",
+      "hookforge": "Webhook delivery service with signing, retries and replay.",
+      "slotify": "Appointment backend with availability rules and scheduled notifications.",
+      "eventpass": "Ticket check-in app that verifies signed QR codes offline.",
+      "spendscope": "Offline personal finance app with budgets, reports and backups.",
+      "shelftrack": "Book collection app with ISBN scanning and reading progress.",
+      "dart_secret": "Dart package that limits how long secrets stay in memory.",
+      "mediavault": "Windows app that catalogues local media without changing the files.",
+      "invoicedesk": "Windows app for invoices, customers, payments and reports.",
+      "quorumkv": "Distributed key-value store on Raft with a gRPC API and snapshots.",
+      "edgeflow-gateway": "API gateway with load balancing, rate limits and circuit breakers.",
+      "novamq": "Message broker with durable queues, topics and dead-letter routing.",
+      "cacheforge": "Thread-safe cache with expiration, eviction and disk recovery.",
+      "routecore": "Routing engine that finds car, bicycle and walking routes.",
+      "filescope": "Disk analyzer that finds large, duplicate and changed files.",
+      "loglens-cli": "Command-line tool that filters logs larger than the available memory.",
+      "filerelay": "File transfer server and client with resumable, verified uploads.",
+      "backuppilot": "Incremental backup tool that stores each file version once.",
+      "configpilot": "Checks configuration files for errors, risks and secrets.",
+      "datasentry": "Checks CSV and JSON datasets and scores their quality.",
+      "fraud-detection-sql-engine": "Fraud rules and transparent risk scores written in SQL.",
+      "sql-performance-optimization-lab": "Slow queries improved and proven with execution plans.",
+      "retail-etl-analytics-sql": "Data warehouse that loads and checks retail sales data.",
+      "e-commerce-analytics-sql": "Revenue, stock, returns and campaign analytics for an online store.",
+      "banking-analytics": "Banking data model with analytical queries and dashboard sources.",
+      "business-request-sql-reporting": "Tracks and reports analytical requests from departments."
+    }
+  },
+  "fun": {
+    "title": "Fun",
+    "description": "Photos and results from hackathons.",
+    "photo": "Photo from {event}"
   }
 }

@@ -1,21 +1,21 @@
 import { clsx } from 'clsx';
-import type { ArchiveFilter } from '@/data/archive';
+import type { CategoryFilter } from '@/types/category';
 
 export type FilterOption = {
-  id: ArchiveFilter;
+  id: CategoryFilter;
   name: string;
 };
 
 type FilterTabsProps = {
   label: string;
   options: FilterOption[];
-  active: ArchiveFilter;
-  onChange: (filter: ArchiveFilter) => void;
+  active: CategoryFilter;
+  onChange: (filter: CategoryFilter) => void;
 };
 
 export function FilterTabs({ label, options, active, onChange }: FilterTabsProps) {
   return (
-    <fieldset className="-ml-1.5 flex flex-wrap gap-x-2">
+    <fieldset className="-ml-1.5 flex animate-enter flex-wrap gap-x-2">
       <legend className="sr-only">{label}</legend>
       {options.map(({ id, name }) => (
         <button

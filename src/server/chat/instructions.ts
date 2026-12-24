@@ -1,8 +1,8 @@
 import 'server-only';
 import { contacts } from '@/config/site';
-import { archive } from '@/data/archive';
 import { achievements, education, experience, skills } from '@/data/career';
 import { projects } from '@/data/projects';
+import { repositoryGroups } from '@/data/repositories';
 import messages from '@/messages/en.json';
 
 const profile = {
@@ -20,10 +20,15 @@ const profile = {
     ...project,
     summary: messages.projects[project.slug].summary,
   })),
-  otherProjects: archive.map(({ key, ...item }) => ({
-    ...item,
-    summary: messages.archive.items[key],
-  })),
+  otherProjects: repositoryGroups.flatMap(({ category, items }) =>
+    items.map(({ slug, name, technology, href }) => ({
+      category,
+      name,
+      technology,
+      href,
+      summary: messages.work.repositories[slug],
+    })),
+  ),
 };
 
 export const chatInstructions = `You are RavanAI, the assistant on the portfolio website of Ravan Ismayilov.

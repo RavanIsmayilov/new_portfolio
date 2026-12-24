@@ -8,6 +8,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'orchestrix',
     name: 'Orchestrix',
+    category: 'web',
     year: 2026,
     kind: 'personal',
     platform: 'web',
@@ -19,6 +20,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'fieldsync-pro',
     name: 'FieldSync Pro',
+    category: 'mobile',
     year: 2026,
     kind: 'personal',
     platform: 'mobile',
@@ -28,6 +30,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'realtimeops',
     name: 'RealtimeOps',
+    category: 'web',
     year: 2026,
     kind: 'personal',
     platform: 'web',
@@ -37,6 +40,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'unhook',
     name: 'Unhook',
+    category: 'web',
     year: 2026,
     kind: 'hackathon',
     platform: 'web',
@@ -48,6 +52,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'chainscope',
     name: 'ChainScope',
+    category: 'web',
     year: 2026,
     kind: 'personal',
     platform: 'web',
@@ -59,6 +64,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'flowboard',
     name: 'FlowBoard',
+    category: 'web',
     year: 2026,
     kind: 'personal',
     platform: 'web',

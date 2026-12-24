@@ -32,14 +32,24 @@ src/
   components/   Shared layout, project and UI components
   config/       Site links and metadata helpers
   content/      Project articles in MDX, one file per language
-  data/         Projects, archive and career data
+  data/         Projects, repositories and career data
   features/     Components that belong to one page
   hooks/        Shared React hooks
   i18n/         Languages, routing and typed messages
   messages/     Interface text for each language
-  server/       Chat instructions, validation and rate limit
+  server/       Photo reader and chat logic
   styles/       Global styles and theme colors
 ```
+
+## Add photos
+
+Put JPG, PNG or WebP files in these folders and push. The site reads them during the build.
+
+| Folder                          | Where they appear                    |
+| ------------------------------- | ------------------------------------ |
+| `public/photos/fun/<hackathon>` | Under that hackathon on the Fun page |
+| `public/photos/fun/other`       | At the end of the Fun page           |
+| `public/photos/about`           | At the bottom of the About page      |
 
 ## Add a project
 

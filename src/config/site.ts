@@ -13,6 +13,6 @@ export const contacts = {
 
 export const navigation = [
   { key: 'work', href: '/' },
-  { key: 'archive', href: '/archive' },
+  { key: 'fun', href: '/fun' },
   { key: 'about', href: '/about' },
 ] as const;

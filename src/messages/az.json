@@ -13,11 +13,8 @@
   },
   "navigation": {
     "work": "İşlər",
-    "archive": "Arxiv",
+    "fun": "Əyləncə",
     "about": "Haqqımda"
-  },
-  "home": {
-    "projects": "Seçilmiş layihələr"
   },
   "projects": {
     "orchestrix": {
@@ -71,26 +68,6 @@
     },
     "screenshot": "{name} interfeysi"
   },
-  "archive": {
-    "title": "Hazırladığım digər layihələr",
-    "description": "Backend sistemləri, infrastruktur alətləri və Android tətbiqləri. Hər birinin mənbə koduna keçid var.",
-    "items": {
-      "bookify": "Rezervasiya toqquşmasının qarşısını verilənlər bazası səviyyəsində alan, çoxşirkətli API. Arxa fon işləri və Kubernetes yerləşdirməsi var.",
-      "supportdesk": "SLA hesablaması, real vaxt yazışması və şirkətlər arasında ciddi məlumat ayrılığı olan müştəri dəstəyi platforması.",
-      "quorumkv": "Raft üzərində qurulmuş paylanmış key-value bazası. gRPC API, dəyişiklik axını və snapshot dəstəyi var.",
-      "edgeflow": "Yük balanslaması, sorğu limiti və circuit breaker dəstəkləyən reverse proxy və API gateway.",
-      "eventpass": "İmzalı QR kodlarla internetsiz bilet yoxlayan və məlumatı sonradan sinxronlaşdıran Android tətbiqi.",
-      "spendscope": "Büdcə, hesabat və ehtiyat nüsxə funksiyaları olan, internetsiz işləyən şəxsi maliyyə tətbiqi.",
-      "dartSecret": "Token və digər məxfi məlumatların yaddaşda qalma müddətini məhdudlaşdıran Dart paketi."
-    },
-    "filter": "Layihələri süz",
-    "categories": {
-      "all": "Hamısı",
-      "backend": "Backend",
-      "infrastructure": "İnfrastruktur",
-      "mobile": "Mobil"
-    }
-  },
   "about": {
     "metaTitle": "Haqqımda",
     "description": "Front-end ilə başladım, sonra mobil tətbiqlərə keçdim, indi isə vaxtımın çoxunu backend sistemlərinə ayırıram. Bakıda yaşayıram, magistraturada blokçeyn texnologiyaları üzrə oxuyuram və uzaqdan iş təkliflərinə açığam.",
@@ -98,7 +75,7 @@
     "skills": "Bacarıqlar",
     "education": "Təhsil",
     "achievements": "Hakatonlar",
-    "place": "{place}-ci yer",
+    "place": "{place, plural, =3 {3-cü} =4 {4-cü} other {#-ci}} yer",
     "skillGroups": {
       "frontend": "Front-end",
       "backend": "Backend",
@@ -121,13 +98,15 @@
       "banktech": "BankTech Hackathon 2025",
       "sustainable": "Sustainable City Solutions Hackathon",
       "taghiyev": "Hacı Zeynalabdin Tağıyev hakatonu",
-      "secure": "Secure Tomorrow Hackathon"
+      "secure": "Secure Tomorrow Hackathon",
+      "green": "Green Hackathon"
     },
     "intro": {
       "summary": "Məhsulun hər qatının necə işlədiyini bilməyi sevən proqram mühəndisiyəm.",
       "path": "Front-end ilə başladım, sonra mobil tətbiqlərə keçdim, indi isə vaxtımın çoxunu backend sistemlərinə ayırıram. Magistraturada blokçeyn texnologiyaları üzrə oxuyuram.",
       "location": "Bakıda yaşayıram və uzaqdan iş təkliflərinə açığam."
-    }
+    },
+    "photo": "Rəvanın şəkli"
   },
   "career": {
     "bir": {
@@ -179,5 +158,60 @@
       "project": "Flutter ilə nə hazırlayıb?",
       "experience": "Harada işləyib?"
     }
+  },
+  "work": {
+    "filter": "Layihələri süz",
+    "categories": {
+      "all": "Hamısı",
+      "web": "Veb",
+      "backend": "Backend",
+      "mobile": "Mobil",
+      "desktop": "Masaüstü",
+      "systems": "Sistemlər və alətlər",
+      "data": "Data və SQL"
+    },
+    "repositories": {
+      "incidentops": "Növbətçi qrafiki, eskalasiya qaydaları və canlı paneli olan insident platforması.",
+      "supportdesk-enterprise": "SLA hesablaması və real vaxt yazışması olan müştəri dəstəyi platforması.",
+      "bookify-platform-api": "İkiqat rezervasiyanın qarşısını verilənlər bazası səviyyəsində alan API.",
+      "ledgercore": "Sətir kilidi, idempotent API və üzləşdirməsi olan ikili yazılış mühasibat sistemi.",
+      "accessgate": "Rollar, sessiyalar, API açarları və audit jurnalı olan giriş xidməti.",
+      "legacybridge": "Oracle sistemlərini .NET və PostgreSQL-ə yoxlamalı keçidlə daşıyan alət.",
+      "ordersphere-api": "Sifariş, stok rezervi, ödəniş və geri qaytarma üçün e-ticarət backend-i.",
+      "stockguard-api": "Bir neçə anbar üçün köçürmə və az qalıq xəbərdarlığı olan inventar API-si.",
+      "supperflow-api": "Hər şirkətin məlumatını ayrı saxlayan müraciət idarəetmə API-si.",
+      "docuflow": "Sənəd versiyalarını saxlayan, mətni çıxaran və fayllarda axtarış edən xidmət.",
+      "apisentinel": "API-ləri cədvəl üzrə yoxlayan və insident açan monitorinq xidməti.",
+      "hookforge": "İmza, təkrar cəhd və yenidən göndərmə dəstəkləyən webhook xidməti.",
+      "slotify": "Boş vaxt hesablaması və planlı bildirişləri olan görüş sistemi backend-i.",
+      "eventpass": "İmzalı QR kodları internetsiz yoxlayan bilet tətbiqi.",
+      "spendscope": "Büdcə, hesabat və ehtiyat nüsxəsi olan internetsiz maliyyə tətbiqi.",
+      "shelftrack": "ISBN skaneri və oxu gedişatı olan kitab kolleksiyası tətbiqi.",
+      "dart_secret": "Məxfi məlumatın yaddaşda qalma müddətini azaldan Dart paketi.",
+      "mediavault": "Lokal media fayllarını dəyişmədən kataloqlaşdıran Windows tətbiqi.",
+      "invoicedesk": "Hesab-faktura, müştəri, ödəniş və hesabatlar üçün Windows tətbiqi.",
+      "quorumkv": "Raft üzərində qurulmuş, gRPC API-si olan paylanmış key-value bazası.",
+      "edgeflow-gateway": "Yük balanslaması, sorğu limiti və circuit breaker olan API gateway.",
+      "novamq": "Davamlı növbələri, mövzuları və dead-letter dəstəyi olan mesaj brokeri.",
+      "cacheforge": "Müddət, çıxarma və diskdən bərpa dəstəkləyən thread-safe keş.",
+      "routecore": "Avtomobil, velosiped və piyada yollarını hesablayan marşrut mühərriki.",
+      "filescope": "Böyük, təkrar və dəyişmiş faylları tapan disk analizatoru.",
+      "loglens-cli": "Yaddaşa sığmayan logları süzən komanda sətri aləti.",
+      "filerelay": "Yarımçıq yükləməni davam etdirən və yoxlayan fayl ötürmə xidməti.",
+      "backuppilot": "Hər fayl versiyasını bir dəfə saxlayan artımlı ehtiyat nüsxə aləti.",
+      "configpilot": "Konfiqurasiya fayllarında səhv, risk və məxfi məlumatı yoxlayır.",
+      "datasentry": "CSV və JSON məlumatlarını yoxlayır və keyfiyyətini qiymətləndirir.",
+      "fraud-detection-sql-engine": "SQL ilə yazılmış fırıldaq qaydaları və izah olunan risk balları.",
+      "sql-performance-optimization-lab": "Yavaş sorğuların icra planları ilə sübut olunan optimallaşdırılması.",
+      "retail-etl-analytics-sql": "Pərakəndə satış məlumatını yükləyən və yoxlayan data warehouse.",
+      "e-commerce-analytics-sql": "Onlayn mağaza üçün gəlir, stok, qaytarma və kampaniya analitikası.",
+      "banking-analytics": "Analitik sorğuları və panel mənbələri olan bank məlumat modeli.",
+      "business-request-sql-reporting": "Şöbələrdən gələn analitik sorğuları izləyir və hesabat hazırlayır."
+    }
+  },
+  "fun": {
+    "title": "Əyləncə",
+    "description": "Hakatonlardan şəkillər və nəticələr.",
+    "photo": "{event} şəkli"
   }
 }

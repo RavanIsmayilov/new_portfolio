@@ -2,6 +2,7 @@ import '@/styles/globals.css';
 import type { Metadata, Viewport } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations } from 'next-intl/server';
+import { Cursor } from '@/components/cursor/cursor';
 import { Backdrop } from '@/components/layout/backdrop';
 import { SiteControls } from '@/components/layout/site-controls';
 import { SkipLink } from '@/components/layout/skip-link';
@@ -52,6 +53,7 @@ export default async function LocaleLayout({
             <ChatProvider>
               <SkipLink />
               <Backdrop />
+              <Cursor />
               <SiteControls />
               {children}
               {isChatEnabled && <ChatPanel />}

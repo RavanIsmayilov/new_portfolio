@@ -4,7 +4,7 @@ import { MainSidebar } from '@/components/layout/main-sidebar';
 import { PageShell } from '@/components/layout/page-shell';
 import { Tagline } from '@/components/layout/tagline';
 import { createPageMetadata } from '@/config/metadata';
-import { ProjectGallery } from '@/features/home/project-gallery';
+import { WorkContent } from '@/features/work/work-content';
 import { resolveLocale } from '@/i18n/params';
 
 export async function generateMetadata({
@@ -21,13 +21,11 @@ export async function generateMetadata({
 }
 
 export default async function HomePage({ params }: PageProps<'/[locale]'>) {
-  const locale = resolveLocale((await params).locale);
-  const t = await getTranslations({ locale, namespace: 'site' });
+  resolveLocale((await params).locale);
 
   return (
     <PageShell sidebar={<MainSidebar />} heading={<Tagline />}>
-      <h1 className="sr-only">{t('title')}</h1>
-      <ProjectGallery />
+      <WorkContent />
     </PageShell>
   );
 }

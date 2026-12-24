@@ -14,6 +14,7 @@ export const achievements = [
   { key: 'sustainable', place: 2 },
   { key: 'taghiyev', place: 2 },
   { key: 'secure', place: 2 },
+  { key: 'green', place: 4 },
 ] as const;
 
 export const skills = [

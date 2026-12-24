@@ -5,6 +5,7 @@ import { PageShell } from '@/components/layout/page-shell';
 import { Tagline } from '@/components/layout/tagline';
 import { createPageMetadata } from '@/config/metadata';
 import { AboutContent } from '@/features/about/about-content';
+import { AboutPhotos } from '@/features/about/about-photos';
 import { resolveLocale } from '@/i18n/params';
 
 export async function generateMetadata({
@@ -27,6 +28,7 @@ export default async function AboutPage({ params }: PageProps<'/[locale]/about'>
   return (
     <PageShell sidebar={<MainSidebar />} heading={<Tagline />}>
       <AboutContent />
+      <AboutPhotos />
     </PageShell>
   );
 }
