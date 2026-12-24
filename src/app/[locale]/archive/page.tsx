@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
-import { useTranslations } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
-import { Container } from '@/components/ui/container';
-import { PageIntro } from '@/components/ui/page-intro';
+import { MainSidebar } from '@/components/layout/main-sidebar';
+import { PageShell } from '@/components/layout/page-shell';
+import { Tagline } from '@/components/layout/tagline';
 import { createPageMetadata } from '@/config/metadata';
-import { ArchiveList } from '@/features/archive/archive-list';
+import { ArchiveContent } from '@/features/archive/archive-content';
 import { resolveLocale } from '@/i18n/params';
 
 export async function generateMetadata({
@@ -24,16 +24,9 @@ export async function generateMetadata({
 export default async function ArchivePage({ params }: PageProps<'/[locale]/archive'>) {
   resolveLocale((await params).locale);
 
-  return <ArchiveContent />;
-}
-
-function ArchiveContent() {
-  const t = useTranslations('archive');
-
   return (
-    <Container>
-      <PageIntro title={t('title')} description={t('description')} />
-      <ArchiveList />
-    </Container>
+    <PageShell sidebar={<MainSidebar />} heading={<Tagline />}>
+      <ArchiveContent />
+    </PageShell>
   );
 }

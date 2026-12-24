@@ -2,7 +2,8 @@
   "site": {
     "name": "Rəvan İsmayılov",
     "title": "Rəvan İsmayılov, proqram mühəndisi",
-    "description": "Bakıda yaşayan proqram mühəndisi. Veb, backend və mobil tətbiqlər hazırlayıram."
+    "description": "Bakıda yaşayan proqram mühəndisi. Veb, backend və mobil tətbiqlər hazırlayıram.",
+    "tagline": "Bakıda yaşayan proqram mühəndisi"
   },
   "common": {
     "skip": "Əsas məzmuna keç",
@@ -16,31 +17,35 @@
     "about": "Haqqımda"
   },
   "home": {
-    "headline": "Mən Rəvanam, məhsulu <em>başdan sona</em> quran proqram mühəndisiyəm.",
     "projects": "Seçilmiş layihələr"
   },
   "projects": {
     "orchestrix": {
+      "label": "Workflow sistemi",
       "summary": "Arxa fon işlərini icra edən, xətadan sonra yenidən cəhd edən və problemin harada yarandığını göstərən sistem."
     },
     "chainscope": {
+      "label": "Blokçeyn monitorinqi",
       "summary": "Ethereum ilə uyğun şəbəkələrdə vəsaitin hərəkətini izləyən və hər risk balını izah edən monitorinq aləti."
     },
     "fieldsync-pro": {
+      "label": "Sahə xidməti tətbiqi",
       "summary": "Texniklərin bütün növbəni internetsiz işləməsinə imkan verən mobil tətbiq."
     },
     "unhook": {
+      "label": "Fırıldaq mesajı yoxlayıcısı",
       "summary": "Azərbaycanca, translit və rusca qarışıq mətnləri başa düşən fırıldaq mesajı yoxlayıcısı."
     },
     "realtimeops": {
+      "label": "İnsident otağı",
       "summary": "Mühəndis komandalarının insidentləri birlikdə izlədiyi və həll etdiyi ortaq məkan."
     },
     "flowboard": {
+      "label": "Kanban tətbiqi",
       "summary": "Kiçik komandalar üçün rolları, layihələri və tapşırıqları olan Kanban tətbiqi."
     }
   },
   "project": {
-    "contents": "Bu səhifədə",
     "demo": "Canlı demo",
     "repository": "Mənbə kodu",
     "next": "Növbəti layihə",
@@ -63,7 +68,8 @@
       "problem": "Problem",
       "solution": "Həll",
       "details": "Texniki detallar"
-    }
+    },
+    "screenshot": "{name} interfeysi"
   },
   "archive": {
     "title": "Hazırladığım digər layihələr",
@@ -76,11 +82,17 @@
       "eventpass": "İmzalı QR kodlarla internetsiz bilet yoxlayan və məlumatı sonradan sinxronlaşdıran Android tətbiqi.",
       "spendscope": "Büdcə, hesabat və ehtiyat nüsxə funksiyaları olan, internetsiz işləyən şəxsi maliyyə tətbiqi.",
       "dartSecret": "Token və digər məxfi məlumatların yaddaşda qalma müddətini məhdudlaşdıran Dart paketi."
+    },
+    "filter": "Layihələri süz",
+    "categories": {
+      "all": "Hamısı",
+      "backend": "Backend",
+      "infrastructure": "İnfrastruktur",
+      "mobile": "Mobil"
     }
   },
   "about": {
     "metaTitle": "Haqqımda",
-    "title": "Hər qatın necə işlədiyini bilmək istəyirəm",
     "description": "Front-end ilə başladım, sonra mobil tətbiqlərə keçdim, indi isə vaxtımın çoxunu backend sistemlərinə ayırıram. Bakıda yaşayıram, magistraturada blokçeyn texnologiyaları üzrə oxuyuram və uzaqdan iş təkliflərinə açığam.",
     "experience": "Təcrübə",
     "skills": "Bacarıqlar",
@@ -110,6 +122,11 @@
       "sustainable": "Sustainable City Solutions Hackathon",
       "taghiyev": "Hacı Zeynalabdin Tağıyev hakatonu",
       "secure": "Secure Tomorrow Hackathon"
+    },
+    "intro": {
+      "summary": "Məhsulun hər qatının necə işlədiyini bilməyi sevən proqram mühəndisiyəm.",
+      "path": "Front-end ilə başladım, sonra mobil tətbiqlərə keçdim, indi isə vaxtımın çoxunu backend sistemlərinə ayırıram. Magistraturada blokçeyn texnologiyaları üzrə oxuyuram.",
+      "location": "Bakıda yaşayıram və uzaqdan iş təkliflərinə açığam."
     }
   },
   "career": {
@@ -139,11 +156,28 @@
     }
   },
   "footer": {
-    "title": "Mənim üçün iş və ya layihə təklifin var?"
+    "email": "E-poçt"
   },
   "notFound": {
     "title": "Belə bir səhifə yoxdur",
     "description": "Keçid köhnəlmiş və ya səhv yazılmış ola bilər.",
     "back": "İşlərimə bax"
+  },
+  "chat": {
+    "name": "RəvanAI",
+    "open": "AI çatı aç",
+    "close": "AI çatı bağla",
+    "reset": "Yenidən başla",
+    "send": "Mesajı göndər",
+    "placeholder": "Rəvan haqqında soruş…",
+    "greeting": "Salam, mən RəvanAI.",
+    "thinking": "Düşünürəm…",
+    "error": "Hazırda cavab verə bilmirəm. Bir az sonra yenidən yoxla və ya Rəvana e-poçt yaz.",
+    "note": "AI cavabları səhv ola bilər.",
+    "suggestions": {
+      "stack": "Rəvan hansı texnologiyalarla işləyir?",
+      "project": "Flutter ilə nə hazırlayıb?",
+      "experience": "Harada işləyib?"
+    }
   }
 }

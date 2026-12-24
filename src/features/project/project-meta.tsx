@@ -14,8 +14,8 @@ export function ProjectMeta({ project }: { project: Project }) {
     <dl className="grid grid-cols-2 gap-6 pt-8 pb-16 md:grid-cols-[1fr_1.4fr_1fr_2fr]">
       {entries.map(({ label, value }) => (
         <div key={label}>
-          <dt className="font-mono text-label text-muted">{label}</dt>
-          <dd className="mt-1">{value}</dd>
+          <dt className="text-muted">{label}</dt>
+          <dd className="mt-0.5">{value}</dd>
         </div>
       ))}
     </dl>

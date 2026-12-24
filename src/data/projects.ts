@@ -1,4 +1,4 @@
-import chainscopeImage from '@/assets/projects/chainscope.webp';
+import chainscopeImage from '@/assets/projects/chainscope-overview.webp';
 import orchestrixImage from '@/assets/projects/orchestrix.webp';
 import unhookImage from '@/assets/projects/unhook.webp';
 import { contacts } from '@/config/site';
@@ -12,22 +12,9 @@ export const projects: readonly Project[] = [
     kind: 'personal',
     platform: 'web',
     stack: ['Java 21', 'Spring Boot', 'React', 'PostgreSQL', 'RabbitMQ'],
-    tone: 'dusk',
-    image: orchestrixImage,
+    screenshot: orchestrixImage,
     repository: `${contacts.github}/orchestrix`,
     demo: 'https://orchestrix-eight.vercel.app',
-  },
-  {
-    slug: 'chainscope',
-    name: 'ChainScope',
-    year: 2026,
-    kind: 'personal',
-    platform: 'web',
-    stack: ['Python', 'FastAPI', 'React', 'PostgreSQL'],
-    tone: 'slate',
-    image: chainscopeImage,
-    repository: `${contacts.github}/chainscope`,
-    demo: 'https://chainscope-omega.vercel.app',
   },
   {
     slug: 'fieldsync-pro',
@@ -36,20 +23,7 @@ export const projects: readonly Project[] = [
     kind: 'personal',
     platform: 'mobile',
     stack: ['Flutter', 'Riverpod', 'Drift', 'Dio'],
-    tone: 'meadow',
     repository: `${contacts.github}/fieldsync_pro`,
-  },
-  {
-    slug: 'unhook',
-    name: 'Unhook',
-    year: 2026,
-    kind: 'hackathon',
-    platform: 'web',
-    stack: ['Next.js', 'Python', 'FastAPI', 'Telegram Bot'],
-    tone: 'tide',
-    image: unhookImage,
-    repository: `${contacts.github}/unhook`,
-    demo: 'https://unhook-hack.vercel.app',
   },
   {
     slug: 'realtimeops',
@@ -58,8 +32,29 @@ export const projects: readonly Project[] = [
     kind: 'personal',
     platform: 'web',
     stack: ['.NET 10', 'Blazor', 'SignalR', 'PostgreSQL'],
-    tone: 'ember',
     repository: `${contacts.github}/realtimeops`,
+  },
+  {
+    slug: 'unhook',
+    name: 'Unhook',
+    year: 2026,
+    kind: 'hackathon',
+    platform: 'web',
+    stack: ['Next.js', 'Python', 'FastAPI', 'Telegram Bot'],
+    screenshot: unhookImage,
+    repository: `${contacts.github}/unhook`,
+    demo: 'https://unhook-hack.vercel.app',
+  },
+  {
+    slug: 'chainscope',
+    name: 'ChainScope',
+    year: 2026,
+    kind: 'personal',
+    platform: 'web',
+    stack: ['Python', 'FastAPI', 'React', 'PostgreSQL'],
+    screenshot: chainscopeImage,
+    repository: `${contacts.github}/chainscope`,
+    demo: 'https://chainscope-omega.vercel.app',
   },
   {
     slug: 'flowboard',
@@ -68,7 +63,6 @@ export const projects: readonly Project[] = [
     kind: 'personal',
     platform: 'web',
     stack: ['Angular 21', 'Java 21', 'Spring Boot', 'PostgreSQL'],
-    tone: 'iris',
     repository: `${contacts.github}/FlowBoard`,
   },
 ];

@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
+import { PageShell } from '@/components/layout/page-shell';
 import { createPageMetadata } from '@/config/metadata';
 import { findProject, projects } from '@/data/projects';
 import { loadArticle } from '@/features/project/load-article';
-import { ProjectPage } from '@/features/project/project-page';
+import { ProjectSidebar } from '@/features/project/project-sidebar';
+import { ProjectView } from '@/features/project/project-view';
 import { resolveLocale } from '@/i18n/params';
 
 type Props = PageProps<'/[locale]/projects/[slug]'>;
@@ -40,8 +42,10 @@ export default async function Page({ params }: Props) {
   const Article = await loadArticle(project.slug, locale);
 
   return (
-    <ProjectPage project={project}>
-      <Article />
-    </ProjectPage>
+    <PageShell sidebar={<ProjectSidebar name={project.name} />}>
+      <ProjectView project={project}>
+        <Article />
+      </ProjectView>
+    </PageShell>
   );
 }

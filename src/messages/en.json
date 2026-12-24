@@ -2,7 +2,8 @@
   "site": {
     "name": "Ravan Ismayilov",
     "title": "Ravan Ismayilov, software engineer",
-    "description": "Software engineer in Baku building web, backend and mobile applications."
+    "description": "Software engineer in Baku building web, backend and mobile applications.",
+    "tagline": "Software engineer in Baku"
   },
   "common": {
     "skip": "Skip to content",
@@ -16,31 +17,35 @@
     "about": "About"
   },
   "home": {
-    "headline": "I’m Ravan, a software engineer who builds the <em>whole product</em>.",
     "projects": "Selected projects"
   },
   "projects": {
     "orchestrix": {
+      "label": "Workflow engine",
       "summary": "A workflow engine that runs background jobs, retries failures and shows exactly where a run broke."
     },
     "chainscope": {
+      "label": "Blockchain monitoring",
       "summary": "A monitoring tool that follows the flow of funds on Ethereum-compatible chains and explains every risk score."
     },
     "fieldsync-pro": {
+      "label": "Field service app",
       "summary": "A field service app that lets technicians finish a full shift without an internet connection."
     },
     "unhook": {
+      "label": "Scam message checker",
       "summary": "A scam message checker that understands Azerbaijani, translit and mixed Russian text."
     },
     "realtimeops": {
+      "label": "Incident room",
       "summary": "A shared room where engineering teams coordinate, track and close live incidents."
     },
     "flowboard": {
+      "label": "Kanban app",
       "summary": "A workspace and Kanban app with roles, projects and task tracking for small teams."
     }
   },
   "project": {
-    "contents": "On this page",
     "demo": "Live demo",
     "repository": "Source code",
     "next": "Next project",
@@ -63,7 +68,8 @@
       "problem": "Problem",
       "solution": "Solution",
       "details": "Engineering details"
-    }
+    },
+    "screenshot": "{name} interface"
   },
   "archive": {
     "title": "More things I’ve built",
@@ -76,11 +82,17 @@
       "eventpass": "Offline ticket check-in app for Android with signed QR codes and conflict-safe sync.",
       "spendscope": "Offline personal finance app for Android with budgets, reports and backups.",
       "dartSecret": "Dart package that limits how long tokens and other secrets stay in memory."
+    },
+    "filter": "Filter projects",
+    "categories": {
+      "all": "All",
+      "backend": "Backend",
+      "infrastructure": "Infrastructure",
+      "mobile": "Mobile"
     }
   },
   "about": {
     "metaTitle": "About",
-    "title": "I like knowing how every layer works",
     "description": "I started with front-end development, moved into mobile, and now spend much of my time on backend systems. I’m based in Baku, study blockchain technologies at master’s level, and I’m open to remote work.",
     "experience": "Experience",
     "skills": "Skills",
@@ -110,6 +122,11 @@
       "sustainable": "Sustainable City Solutions Hackathon",
       "taghiyev": "Haji Zeynalabdin Taghiyev Hackathon",
       "secure": "Secure Tomorrow Hackathon"
+    },
+    "intro": {
+      "summary": "I’m a software engineer who likes knowing how every layer of a product works.",
+      "path": "I started with front-end development, moved into mobile, and now spend much of my time on backend systems. I also study blockchain technologies at master’s level.",
+      "location": "I live in Baku and I’m open to remote work."
     }
   },
   "career": {
@@ -139,11 +156,28 @@
     }
   },
   "footer": {
-    "title": "Have a role or a project in mind?"
+    "email": "Email"
   },
   "notFound": {
     "title": "This page doesn’t exist",
     "description": "The link may be old or mistyped.",
     "back": "See my work"
+  },
+  "chat": {
+    "name": "RavanAI",
+    "open": "Open AI chat",
+    "close": "Close AI chat",
+    "reset": "Start again",
+    "send": "Send message",
+    "placeholder": "Ask about Ravan…",
+    "greeting": "Hi, I’m RavanAI.",
+    "thinking": "Thinking…",
+    "error": "I can’t answer right now. Please try again later or send Ravan an email.",
+    "note": "AI answers can be wrong.",
+    "suggestions": {
+      "stack": "Which technologies does Ravan use?",
+      "project": "What did he build with Flutter?",
+      "experience": "Where has he worked?"
+    }
   }
 }

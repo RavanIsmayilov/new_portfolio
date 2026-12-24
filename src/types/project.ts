@@ -7,8 +7,6 @@ export type ProjectKind = 'personal' | 'hackathon';
 
 export type ProjectPlatform = 'web' | 'mobile';
 
-export type CoverTone = 'dusk' | 'slate' | 'meadow' | 'tide' | 'ember' | 'iris';
-
 export type Project = {
   slug: ProjectSlug;
   name: string;
@@ -16,8 +14,7 @@ export type Project = {
   kind: ProjectKind;
   platform: ProjectPlatform;
   stack: readonly string[];
-  tone: CoverTone;
-  image?: StaticImageData;
+  screenshot?: StaticImageData;
   repository: string;
   demo?: string;
 };
