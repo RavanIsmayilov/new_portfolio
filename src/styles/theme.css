@@ -1,23 +1,31 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --canvas: #fafcfd;
-  --ink: #32404f;
-  --muted: #657280;
-  --accent: #bb4a1a;
+  --canvas: #f7f7f6;
+  --panel: #efefee;
+  --field: #ffffff;
+  --ink: #2a3743;
+  --muted: #6b7279;
+  --accent: #c9461b;
+  --grain-opacity: 0.2;
   color-scheme: light;
 }
 
 .dark {
-  --canvas: #11161b;
-  --ink: #dfe6ec;
-  --muted: #93a0ad;
-  --accent: #f28a5a;
+  --canvas: #161718;
+  --panel: #1c1d1f;
+  --field: #26282a;
+  --ink: #e6e8ea;
+  --muted: #969ca2;
+  --accent: #f07a4b;
+  --grain-opacity: 0.12;
   color-scheme: dark;
 }
 
 @theme inline {
   --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-field: var(--field);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
@@ -27,17 +35,29 @@
 }
 
 @theme {
-  --text-label: 0.8125rem;
-  --text-label--line-height: 1.5;
+  --text-ui: 0.9375rem;
+  --text-ui--line-height: 1.5;
   --text-body: 1rem;
-  --text-body--line-height: 1.7;
-  --text-title: 1.1875rem;
-  --text-title--line-height: 1.4;
-  --text-title--letter-spacing: -0.01em;
-  --text-section: 2rem;
-  --text-section--line-height: 1.2;
-  --text-section--letter-spacing: -0.02em;
-  --text-display: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
-  --text-display--line-height: 1.1;
+  --text-body--line-height: 1.65;
+  --text-section: 1.625rem;
+  --text-section--line-height: 1.25;
+  --text-section--letter-spacing: -0.015em;
+  --text-display: clamp(2rem, 1.6rem + 1.4vw, 2.625rem);
+  --text-display--line-height: 1.12;
   --text-display--letter-spacing: -0.02em;
+  --animate-enter: enter 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-drift: drift 14s ease-in-out infinite alternate;
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      filter: blur(10px);
+    }
+  }
+
+  @keyframes drift {
+    to {
+      transform: translate(18%, 14%) scale(1.25);
+    }
+  }
 }

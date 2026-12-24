@@ -2,7 +2,6 @@
 @import "@fontsource-variable/geist";
 @import "@fontsource-variable/geist-mono";
 @import "@fontsource-variable/source-serif-4";
-@import "@fontsource-variable/source-serif-4/wght-italic.css";
 @import "./theme.css";
 
 @layer base {
@@ -12,7 +11,7 @@
   }
 
   body {
-    @apply bg-canvas font-sans text-base text-ink antialiased;
+    @apply bg-canvas font-sans text-ui text-ink antialiased;
   }
 
   :focus-visible {
@@ -27,5 +26,22 @@
     html {
       scroll-behavior: auto;
     }
+  }
+}
+
+@utility grain {
+  background-image: url("/grain.svg");
+  opacity: var(--grain-opacity);
+}
+
+@utility fade-under {
+  background: linear-gradient(var(--canvas) 35%, transparent);
+  backdrop-filter: blur(6px);
+  mask-image: linear-gradient(#000 55%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-"] {
+    animation: none;
   }
 }
