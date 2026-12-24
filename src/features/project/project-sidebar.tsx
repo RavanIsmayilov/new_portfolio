@@ -23,11 +23,13 @@ export function ProjectSidebar({ name }: { name: string }) {
             <ArrowLeft aria-hidden size={14} strokeWidth={1.5} />
             {t('navigation.work')}
           </Link>
-          <span aria-hidden>/</span>
-          <span className="text-ink">{name}</span>
+          <span className="hidden text-ink before:mr-1.5 before:text-muted before:content-['/'] lg:inline">
+            {name}
+          </span>
         </div>
       }
     >
+      <p className="flex min-h-11 items-center lg:hidden">{name}</p>
       <SectionNav label={name} sections={sections} />
     </Sidebar>
   );
