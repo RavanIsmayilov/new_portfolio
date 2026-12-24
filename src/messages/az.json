@@ -1,0 +1,149 @@
+{
+  "site": {
+    "name": "Rəvan İsmayılov",
+    "title": "Rəvan İsmayılov, proqram mühəndisi",
+    "description": "Bakıda yaşayan proqram mühəndisi. Veb, backend və mobil tətbiqlər hazırlayıram."
+  },
+  "common": {
+    "skip": "Əsas məzmuna keç",
+    "mainNavigation": "Əsas menyu",
+    "language": "Dil",
+    "toggleTheme": "İşıqlı və qaranlıq rejimi dəyiş"
+  },
+  "navigation": {
+    "work": "İşlər",
+    "archive": "Arxiv",
+    "about": "Haqqımda"
+  },
+  "home": {
+    "headline": "Mən Rəvanam, məhsulu <em>başdan sona</em> quran proqram mühəndisiyəm.",
+    "projects": "Seçilmiş layihələr"
+  },
+  "projects": {
+    "orchestrix": {
+      "summary": "Arxa fon işlərini icra edən, xətadan sonra yenidən cəhd edən və problemin harada yarandığını göstərən sistem."
+    },
+    "chainscope": {
+      "summary": "Ethereum ilə uyğun şəbəkələrdə vəsaitin hərəkətini izləyən və hər risk balını izah edən monitorinq aləti."
+    },
+    "fieldsync-pro": {
+      "summary": "Texniklərin bütün növbəni internetsiz işləməsinə imkan verən mobil tətbiq."
+    },
+    "unhook": {
+      "summary": "Azərbaycanca, translit və rusca qarışıq mətnləri başa düşən fırıldaq mesajı yoxlayıcısı."
+    },
+    "realtimeops": {
+      "summary": "Mühəndis komandalarının insidentləri birlikdə izlədiyi və həll etdiyi ortaq məkan."
+    },
+    "flowboard": {
+      "summary": "Kiçik komandalar üçün rolları, layihələri və tapşırıqları olan Kanban tətbiqi."
+    }
+  },
+  "project": {
+    "contents": "Bu səhifədə",
+    "demo": "Canlı demo",
+    "repository": "Mənbə kodu",
+    "next": "Növbəti layihə",
+    "meta": {
+      "year": "İl",
+      "kind": "Növ",
+      "platform": "Platforma",
+      "stack": "Texnologiyalar"
+    },
+    "kinds": {
+      "personal": "Şəxsi layihə",
+      "hackathon": "Komanda hakatonu"
+    },
+    "platforms": {
+      "web": "Veb",
+      "mobile": "iOS, Android"
+    },
+    "sections": {
+      "overview": "Ümumi baxış",
+      "problem": "Problem",
+      "solution": "Həll",
+      "details": "Texniki detallar"
+    }
+  },
+  "archive": {
+    "title": "Hazırladığım digər layihələr",
+    "description": "Backend sistemləri, infrastruktur alətləri və Android tətbiqləri. Hər birinin mənbə koduna keçid var.",
+    "items": {
+      "bookify": "Rezervasiya toqquşmasının qarşısını verilənlər bazası səviyyəsində alan, çoxşirkətli API. Arxa fon işləri və Kubernetes yerləşdirməsi var.",
+      "supportdesk": "SLA hesablaması, real vaxt yazışması və şirkətlər arasında ciddi məlumat ayrılığı olan müştəri dəstəyi platforması.",
+      "quorumkv": "Raft üzərində qurulmuş paylanmış key-value bazası. gRPC API, dəyişiklik axını və snapshot dəstəyi var.",
+      "edgeflow": "Yük balanslaması, sorğu limiti və circuit breaker dəstəkləyən reverse proxy və API gateway.",
+      "eventpass": "İmzalı QR kodlarla internetsiz bilet yoxlayan və məlumatı sonradan sinxronlaşdıran Android tətbiqi.",
+      "spendscope": "Büdcə, hesabat və ehtiyat nüsxə funksiyaları olan, internetsiz işləyən şəxsi maliyyə tətbiqi.",
+      "dartSecret": "Token və digər məxfi məlumatların yaddaşda qalma müddətini məhdudlaşdıran Dart paketi."
+    }
+  },
+  "about": {
+    "metaTitle": "Haqqımda",
+    "title": "Hər qatın necə işlədiyini bilmək istəyirəm",
+    "description": "Front-end ilə başladım, sonra mobil tətbiqlərə keçdim, indi isə vaxtımın çoxunu backend sistemlərinə ayırıram. Bakıda yaşayıram, magistraturada blokçeyn texnologiyaları üzrə oxuyuram və uzaqdan iş təkliflərinə açığam.",
+    "experience": "Təcrübə",
+    "skills": "Bacarıqlar",
+    "education": "Təhsil",
+    "achievements": "Hakatonlar",
+    "place": "{place}-ci yer",
+    "skillGroups": {
+      "frontend": "Front-end",
+      "backend": "Backend",
+      "mobile": "Mobil",
+      "tools": "Alətlər"
+    },
+    "degrees": {
+      "master": {
+        "field": "Kriptovalyuta və blokçeyn texnologiyaları",
+        "level": "Magistratura, davam edir",
+        "school": "Azərbaycan Texniki Universiteti"
+      },
+      "bachelor": {
+        "field": "Kompüter mühəndisliyi",
+        "level": "Bakalavr, tədris ingilis dilində",
+        "school": "Azərbaycan Dövlət Neft və Sənaye Universiteti"
+      }
+    },
+    "awards": {
+      "banktech": "BankTech Hackathon 2025",
+      "sustainable": "Sustainable City Solutions Hackathon",
+      "taghiyev": "Hacı Zeynalabdin Tağıyev hakatonu",
+      "secure": "Secure Tomorrow Hackathon"
+    }
+  },
+  "career": {
+    "bir": {
+      "role": "Front-end proqramçı, təcrübəçi",
+      "summary": "Responsiv interfeyslər və təkrar istifadə olunan UI komponentləri hazırladım, REST API inteqrasiyalarında və kod yoxlamalarında iştirak etdim."
+    },
+    "ayes": {
+      "role": "Kiçik front-end proqramçı",
+      "summary": "Angular, RxJS və DevExtreme ilə veb tətbiqlər hazırladım, backend komandası ilə API inteqrasiyaları və performans üzərində işlədim."
+    },
+    "qss": {
+      "role": "Mobil proqramçı, təcrübəçi",
+      "summary": "iOS və Android üçün Flutter tətbiqləri hazırladım, unit və inteqrasiya testləri yazdım, real cihazlarda tapılan xətaları düzəltdim."
+    },
+    "nummix": {
+      "role": "Mobil proqramçı, təcrübəçi",
+      "summary": "Flutter və React Native ilə müştəri layihələrinə funksiyalar əlavə etdim, onları cihaz və emulyatorlarda yoxladım."
+    },
+    "atl": {
+      "role": "Front-end təlimçisi",
+      "summary": "HTML, CSS, JavaScript və React dərslərini real layihələr və kod yoxlamaları ilə keçdim."
+    },
+    "coders": {
+      "role": "Front-end mentoru",
+      "summary": "Tələbələrə front-end layihələrində və inkişaf planlarında dəstək oldum."
+    }
+  },
+  "footer": {
+    "title": "Mənim üçün iş və ya layihə təklifin var?"
+  },
+  "notFound": {
+    "title": "Belə bir səhifə yoxdur",
+    "description": "Keçid köhnəlmiş və ya səhv yazılmış ola bilər.",
+    "back": "İşlərimə bax"
+  }
+}
