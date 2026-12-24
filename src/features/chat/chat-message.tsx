@@ -1,11 +1,9 @@
 import type { UIMessage } from 'ai';
 import { clsx } from 'clsx';
+import { messageText } from './message-text';
 
 export function ChatMessage({ message }: { message: UIMessage }) {
-  const text = message.parts
-    .filter((part) => part.type === 'text')
-    .map((part) => part.text)
-    .join('');
+  const text = messageText(message);
 
   if (!text) {
     return null;

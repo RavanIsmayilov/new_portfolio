@@ -1,6 +1,7 @@
 import type { ChatStatus, UIMessage } from 'ai';
 import { useTranslations } from 'next-intl';
 import { ChatMessage } from './chat-message';
+import { hasFailed } from './message-text';
 
 type ChatMessagesProps = {
   messages: UIMessage[];
@@ -17,7 +18,7 @@ export function ChatMessages({ messages, status }: ChatMessagesProps) {
           <ChatMessage key={message.id} message={message} />
         ))}
         {status === 'submitted' && <p className="text-muted">{t('thinking')}</p>}
-        {status === 'error' && <p className="text-accent">{t('error')}</p>}
+        {hasFailed(messages, status) && <p className="text-accent">{t('error')}</p>}
       </div>
     </div>
   );
