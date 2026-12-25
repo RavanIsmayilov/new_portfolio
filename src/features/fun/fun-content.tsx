@@ -9,28 +9,31 @@ const otherFolder = 'other';
 export async function FunContent() {
   const t = await getTranslations();
   const events = await Promise.all(
-    achievements.map(async ({ key, place }) => ({
-      key,
-      title: t(`about.awards.${key}`),
-      result: t('about.place', { place }),
-      photos: await readPhotos(`fun/${key}`),
-    })),
+    achievements.map(async ({ key, place }) => {
+      const photos = await readPhotos(`fun/${key}`);
+      const event = {
+        title: t(`about.awards.${key}`),
+        result: t('about.place', { place }),
+      };
+
+      return photos.length > 0 ? photos.map((photo) => ({ ...event, photo })) : [event];
+    }),
   );
   const others = await readPhotos(`fun/${otherFolder}`);
+  const items = [
+    ...events.flat(),
+    ...others.map((photo) => ({ title: t('fun.title'), photo })),
+  ];
 
   return (
     <>
       <h1 className="sr-only">{t('fun.title')}</h1>
       <Masonry columns="three">
-        {events.map(({ key, ...event }, index) => (
-          <FunItem key={key} index={index} {...event} />
-        ))}
-        {others.map((photo, index) => (
+        {items.map((item, index) => (
           <FunItem
-            key={photo.src}
-            index={events.length + index}
-            title={t('fun.title')}
-            photos={[photo]}
+            key={'photo' in item ? item.photo.src : item.title}
+            index={index}
+            {...item}
           />
         ))}
       </Masonry>

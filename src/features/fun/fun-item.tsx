@@ -8,7 +8,7 @@ type FunItemProps = {
   index: number;
   title: string;
   result?: string;
-  photos: Photo[];
+  photo?: Photo;
 };
 
 const tiles = [
@@ -19,19 +19,16 @@ const tiles = [
   'aspect-4/3 bg-[#6e5d30]',
 ] as const;
 
-export function FunItem({ index, title, result, photos }: FunItemProps) {
+export function FunItem({ index, title, result, photo }: FunItemProps) {
   const t = useTranslations('fun');
 
   return (
     <MasonryItem index={index}>
-      <div className="space-y-4">
-        {photos.map((photo) => (
-          <PhotoFrame key={photo.src} photo={photo} alt={t('photo', { event: title })} />
-        ))}
-        {photos.length === 0 && (
-          <Tile className={tiles[index % tiles.length] ?? tiles[0]}>{result}</Tile>
-        )}
-      </div>
+      {photo ? (
+        <PhotoFrame photo={photo} alt={t('photo', { event: title })} />
+      ) : (
+        <Tile className={tiles[index % tiles.length] ?? tiles[0]}>{result}</Tile>
+      )}
       {result && (
         <>
           <p className="pt-2.5 font-medium">{title}</p>
