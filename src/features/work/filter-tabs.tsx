@@ -4,6 +4,7 @@ import type { CategoryFilter } from '@/types/category';
 export type FilterOption = {
   id: CategoryFilter;
   name: string;
+  count: number;
 };
 
 type FilterTabsProps = {
@@ -15,15 +16,15 @@ type FilterTabsProps = {
 
 export function FilterTabs({ label, options, active, onChange }: FilterTabsProps) {
   return (
-    <fieldset className="-ml-1.5 flex animate-enter flex-wrap gap-x-2">
+    <fieldset className="-ml-1.5 flex min-w-0 animate-enter gap-x-2 overflow-x-auto [scrollbar-width:none] lg:flex-wrap">
       <legend className="sr-only">{label}</legend>
-      {options.map(({ id, name }) => (
+      {options.map(({ id, name, count }) => (
         <button
           key={id}
           type="button"
           aria-pressed={id === active}
           onClick={() => onChange(id)}
-          className="group flex min-h-11 cursor-pointer items-center lg:min-h-0"
+          className="group flex min-h-11 shrink-0 cursor-pointer whitespace-nowrap items-center lg:min-h-0"
         >
           <span
             className={clsx(
@@ -33,7 +34,7 @@ export function FilterTabs({ label, options, active, onChange }: FilterTabsProps
                 : 'text-muted group-hover:text-accent',
             )}
           >
-            {name}
+            {name} <span className="text-[0.8em] opacity-70">{count}</span>
           </span>
         </button>
       ))}

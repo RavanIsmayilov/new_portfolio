@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 
 const layouts = {
-  two: '@xl:columns-2',
   three: '@md:columns-2 @2xl:columns-3',
   four: 'columns-2 @2xl:columns-4',
 } as const;

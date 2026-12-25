@@ -25,10 +25,10 @@ const profile = {
     summary: messages.projects[project.slug].summary,
   })),
   otherProjects: repositoryGroups.flatMap(({ category, items }) =>
-    items.map(({ slug, name, technology, href }) => ({
+    items.map(({ slug, name, stack, href }) => ({
       category,
       name,
-      technology,
+      stack,
       href,
       summary: messages.work.repositories[slug],
     })),

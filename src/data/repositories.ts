@@ -1,21 +1,19 @@
 import { contacts } from '@/config/site';
-import type { Language } from '@/types/repository';
 
 function repository<const Slug extends string>(
   slug: Slug,
   name: string,
-  language: Language,
-  technology: string = language,
+  ...stack: string[]
 ) {
-  return { slug, name, language, technology, href: `${contacts.github}/${slug}` };
+  return { slug, name, stack, href: `${contacts.github}/${slug}` };
 }
 
 export const repositoryGroups = [
   {
     category: 'web',
     items: [
-      repository('incidentops', 'IncidentOps', 'Java', 'Java + React'),
-      repository('supportdesk-enterprise', 'SupportDesk', 'Java', 'Java + Next.js'),
+      repository('incidentops', 'IncidentOps', 'Java', 'React'),
+      repository('supportdesk-enterprise', 'SupportDesk', 'Java', 'Next.js'),
     ],
   },
   {
@@ -78,3 +76,5 @@ export const repositoryGroups = [
     ],
   },
 ] as const;
+
+export type RepositorySlug = (typeof repositoryGroups)[number]['items'][number]['slug'];
