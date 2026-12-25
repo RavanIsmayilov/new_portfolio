@@ -10,7 +10,11 @@ const profile = {
   introduction: messages.about.intro,
   contacts,
   skills,
-  experience: experience.map(({ key, ...job }) => ({ ...job, ...messages.career[key] })),
+  experience: experience.map(({ key, ...job }) => ({
+    ...job,
+    to: job.to ?? 'present',
+    ...messages.career[key],
+  })),
   education: education.map((key) => messages.about.degrees[key]),
   hackathons: achievements.map(({ key, place }) => ({
     place,

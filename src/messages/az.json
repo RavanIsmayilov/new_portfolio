@@ -72,6 +72,7 @@
     "metaTitle": "Haqqımda",
     "description": "Front-end ilə başladım, sonra mobil tətbiqlərə keçdim, indi isə vaxtımın çoxunu backend sistemlərinə ayırıram. Bakıda yaşayıram, magistraturada blokçeyn texnologiyaları üzrə oxuyuram və uzaqdan iş təkliflərinə açığam.",
     "experience": "Təcrübə",
+    "present": "İndi",
     "skills": "Bacarıqlar",
     "education": "Təhsil",
     "achievements": "Hakatonlar",
@@ -111,23 +112,31 @@
   "career": {
     "bir": {
       "role": "Front-end proqramçı, təcrübəçi",
-      "summary": "Responsiv interfeyslər və təkrar istifadə olunan UI komponentləri hazırladım, REST API inteqrasiyalarında və kod yoxlamalarında iştirak etdim."
+      "summary": "Responsiv interfeyslər və təkrar istifadə olunan UI komponentləri hazırlayıram, komanda ilə REST API inteqrasiyaları və kod yoxlamaları üzərində işləyirəm."
     },
     "ayes": {
-      "role": "Kiçik front-end proqramçı",
-      "summary": "Angular, RxJS və DevExtreme ilə veb tətbiqlər hazırladım, backend komandası ilə API inteqrasiyaları və performans üzərində işlədim."
+      "role": "Software developer",
+      "summary": "Şirkətin veb tətbiqlərini Angular, RxJS və DevExtreme ilə qurub inkişaf etdirdim. Backend komandası ilə REST API inteqrasiyalarını hazırladım, təkrar istifadə olunan komponentlər yaratdım və tətbiqlərin performansını yaxşılaşdırdım."
     },
     "qss": {
-      "role": "Mobil proqramçı, təcrübəçi",
-      "summary": "iOS və Android üçün Flutter tətbiqləri hazırladım, unit və inteqrasiya testləri yazdım, real cihazlarda tapılan xətaları düzəltdim."
+      "role": "Flutter proqramçı, təcrübəçi",
+      "summary": "Mobil komandada Flutter tətbiqlərini hazırladım və inkişaf etdirdim: yeni funksiyalar əlavə etdim, xətaları düzəltdim və performansı yaxşılaşdırdım."
     },
     "nummix": {
-      "role": "Mobil proqramçı, təcrübəçi",
-      "summary": "Flutter və React Native ilə müştəri layihələrinə funksiyalar əlavə etdim, onları cihaz və emulyatorlarda yoxladım."
+      "role": "Flutter proqramçı, təcrübəçi",
+      "summary": "Real layihələrdə Flutter və React Native tətbiqlərinin hazırlanmasında, testində və xətalarının düzəldilməsində iştirak etdim."
+    },
+    "hubpoint": {
+      "role": "Software developer",
+      "summary": "Süni intellekt əsaslı görüş planlaşdırma platformasının responsiv interfeyslərini və backend inteqrasiyalarını hazırladım."
     },
     "atl": {
       "role": "Front-end təlimçisi",
       "summary": "HTML, CSS, JavaScript və React dərslərini real layihələr və kod yoxlamaları ilə keçdim."
+    },
+    "turingsec": {
+      "role": "Software developer",
+      "summary": "Kibertəhlükəsizlik startapında React ilə UI komponentləri hazırladım, xətaları düzəltdim və performansı bütün ekran ölçülərində yaxşılaşdırdım."
     },
     "coders": {
       "role": "Front-end mentoru",

@@ -72,6 +72,7 @@
     "metaTitle": "About",
     "description": "I started with front-end development, moved into mobile, and now spend much of my time on backend systems. I’m based in Baku, study blockchain technologies at master’s level, and I’m open to remote work.",
     "experience": "Experience",
+    "present": "Now",
     "skills": "Skills",
     "education": "Education",
     "achievements": "Hackathons",
@@ -111,23 +112,31 @@
   "career": {
     "bir": {
       "role": "Front-end developer, intern",
-      "summary": "Built responsive interfaces and reusable UI components, integrated REST APIs and took part in code reviews."
+      "summary": "I build responsive interfaces and reusable UI components, and work with the team on REST API integrations and code reviews."
     },
     "ayes": {
-      "role": "Junior front-end developer",
-      "summary": "Developed web applications with Angular, RxJS and DevExtreme, and worked with the backend team on API integrations and performance."
+      "role": "Software developer",
+      "summary": "Built and extended the company’s web applications with Angular, RxJS and DevExtreme. Delivered REST API integrations with the backend team, created reusable components and improved application performance."
     },
     "qss": {
-      "role": "Mobile developer, intern",
-      "summary": "Built and maintained Flutter apps for iOS and Android, wrote unit and integration tests, and fixed bugs found on real devices."
+      "role": "Flutter developer, intern",
+      "summary": "Built and maintained Flutter apps in a mobile team: added new features, fixed bugs and improved performance."
     },
     "nummix": {
-      "role": "Mobile developer, intern",
-      "summary": "Developed features for client projects with Flutter and React Native, and tested them on devices and emulators."
+      "role": "Flutter developer, intern",
+      "summary": "Helped develop, test and debug Flutter and React Native apps on real projects."
+    },
+    "hubpoint": {
+      "role": "Software developer",
+      "summary": "Built responsive interfaces and backend integrations for an AI-powered meeting scheduling platform."
     },
     "atl": {
       "role": "Front-end instructor",
       "summary": "Taught HTML, CSS, JavaScript and React through real projects and code reviews."
+    },
+    "turingsec": {
+      "role": "Software developer",
+      "summary": "Developed React UI components for a cybersecurity startup, fixed bugs and improved performance across screen sizes."
     },
     "coders": {
       "role": "Front-end mentor",
