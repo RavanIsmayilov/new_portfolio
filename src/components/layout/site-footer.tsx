@@ -12,7 +12,7 @@ export function SiteFooter() {
 
   return (
     <footer className="pt-24 pb-6">
-      <ul className="flex flex-wrap gap-x-6 text-muted">
+      <ul className="flex flex-wrap gap-x-6 text-muted lg:justify-end lg:gap-x-8">
         {links.map(({ name, href }) => (
           <li key={name}>
             <a
