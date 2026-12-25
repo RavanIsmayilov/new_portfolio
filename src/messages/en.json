@@ -144,7 +144,9 @@
     }
   },
   "footer": {
-    "email": "Email"
+    "email": "Email",
+    "copyEmail": "Copy email",
+    "copied": "Copied"
   },
   "notFound": {
     "title": "This page doesn’t exist",
@@ -170,6 +172,8 @@
   },
   "work": {
     "filter": "Filter projects",
+    "open": "Open project",
+    "list": "Projects",
     "categories": {
       "all": "All",
       "web": "Web",

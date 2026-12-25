@@ -144,7 +144,9 @@
     }
   },
   "footer": {
-    "email": "E-poçt"
+    "email": "E-poçt",
+    "copyEmail": "E-poçtu kopyala",
+    "copied": "Kopyalandı"
   },
   "notFound": {
     "title": "Belə bir səhifə yoxdur",
@@ -170,6 +172,8 @@
   },
   "work": {
     "filter": "Layihələri süz",
+    "open": "Layihəyə bax",
+    "list": "Layihələr",
     "categories": {
       "all": "Hamısı",
       "web": "Veb",

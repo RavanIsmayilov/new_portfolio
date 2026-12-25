@@ -1,10 +1,10 @@
 import { useTranslations } from 'next-intl';
 import { contacts } from '@/config/site';
+import { CopyEmail } from './copy-email';
 
 export function SiteFooter() {
   const t = useTranslations('footer');
   const links = [
-    { name: t('email'), href: `mailto:${contacts.email}` },
     { name: 'GitHub', href: contacts.github },
     { name: 'LinkedIn', href: contacts.linkedin },
     { name: 'Dev.to', href: contacts.devto },
@@ -13,6 +13,12 @@ export function SiteFooter() {
   return (
     <footer className="pt-24 pb-6">
       <ul className="flex flex-wrap gap-x-6 text-muted lg:justify-end lg:gap-x-8">
+        <li>
+          <CopyEmail
+            email={contacts.email}
+            labels={{ name: t('email'), copy: t('copyEmail'), copied: t('copied') }}
+          />
+        </li>
         {links.map(({ name, href }) => (
           <li key={name}>
             <a
